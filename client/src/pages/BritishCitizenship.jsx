@@ -25,37 +25,33 @@ export default function BritishCitizenship() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container">
           <InfoBox {...whatIs} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={eligibility.title} subtitle={eligibility.subtitle} />
           <CheckCard items={eligibility.items} columns={2} />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--tight">
         <CTABanner {...feeCta} />
       </section>
 
       <section className="section">
         <div className="container">
-          <StepList
-            title={howToApply.title}
-            subtitle={howToApply.subtitle}
-            steps={howToApply.steps}
-          />
+          <StepList title={howToApply.title} subtitle={howToApply.subtitle} steps={howToApply.steps} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={documents.title} subtitle={documents.subtitle} />
-          <CheckCard items={documents.items} columns={2} icon="file-check" />
+          <CheckCard items={documents.items} columns={2} icon="file-text" className="ui-check-card--iconrow" />
         </div>
       </section>
 

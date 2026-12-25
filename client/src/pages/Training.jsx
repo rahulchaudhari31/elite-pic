@@ -2,7 +2,8 @@ import data from '../data/training.js';
 import PageHero from '../components/layout/PageHero.jsx';
 import SectionHeading from '../components/ui/SectionHeading.jsx';
 import InfoBox from '../components/ui/InfoBox.jsx';
-import FeatureCard from '../components/ui/FeatureCard.jsx';
+import StackCard from '../components/ui/StackCard.jsx';
+import TextCard from '../components/ui/TextCard.jsx';
 import CheckCard from '../components/ui/CheckCard.jsx';
 import CTABanner from '../components/ui/CTABanner.jsx';
 import HelpSection from '../components/ui/HelpSection.jsx';
@@ -31,41 +32,41 @@ export default function Training() {
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--tint">
         <div className="container">
           <SectionHeading title={attend.title} />
-          <FeatureCard items={attend.items} columns={attend.columns} icon="users" />
+          <StackCard items={attend.items} columns={2} />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <SectionHeading title={courses.title} />
-          <FeatureCard items={courses.items} columns={courses.columns} />
-        </div>
-      </section>
-
-      <section className="section section--card">
-        <div className="container">
-          <SectionHeading title={formats.title} />
-          <FeatureCard items={formats.items} columns={formats.columns} />
+          <StackCard items={courses.items} columns={2} listBullet="dot" />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-          <SectionHeading title={outcomes.title} />
-          <CheckCard items={outcomes.items} columns={outcomes.columns} icon="award" />
+          <SectionHeading title={formats.title} />
+          <TextCard items={formats.items} columns={2} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--slate">
+        <div className="container">
+          <SectionHeading title={outcomes.title} />
+          <CheckCard items={outcomes.items} columns={2} className="ui-check-card--small" />
+        </div>
+      </section>
+
+      <section className="section section--tight">
         <CTABanner {...cta} />
       </section>
 
       <HelpSection {...help} />
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container container--narrow">
           <SectionHeading title={faqs.title} />
           <Accordion items={faqs.items} />

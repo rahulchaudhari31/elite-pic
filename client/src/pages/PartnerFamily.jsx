@@ -1,28 +1,16 @@
 import data from '../data/partnerFamily.js';
 import PageHero from '../components/layout/PageHero.jsx';
 import SectionHeading from '../components/ui/SectionHeading.jsx';
-import InfoBox from '../components/ui/InfoBox.jsx';
+import StackCard from '../components/ui/StackCard.jsx';
 import CheckCard from '../components/ui/CheckCard.jsx';
-import FeatureCard from '../components/ui/FeatureCard.jsx';
-import WarningCard from '../components/ui/WarningCard.jsx';
-import StepList from '../components/ui/StepList.jsx';
+import InfoBox from '../components/ui/InfoBox.jsx';
+import PlainChecklist from '../components/ui/PlainChecklist.jsx';
 import CTABanner from '../components/ui/CTABanner.jsx';
 import HelpSection from '../components/ui/HelpSection.jsx';
 import Accordion from '../components/ui/Accordion.jsx';
 
 export default function PartnerFamily() {
-  const {
-    hero,
-    intro,
-    types,
-    eligibility,
-    financial,
-    route,
-    refusals,
-    cta,
-    help,
-    faqs,
-  } = data;
+  const { hero, intro, types, eligibility, financial, route, refusals, cta, help, faqs } = data;
 
   return (
     <>
@@ -41,37 +29,38 @@ export default function PartnerFamily() {
       <section className="section">
         <div className="container">
           <SectionHeading title={types.title} />
-          <FeatureCard items={types.items} columns={types.columns} />
+          <StackCard items={types.items} columns={2} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={eligibility.title} />
           <CheckCard items={eligibility.items} columns={2} />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container">
           <InfoBox {...financial} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
-          <StepList title={route.title} steps={route.steps} />
+          <SectionHeading title={route.title} />
+          <PlainChecklist steps={route.steps} />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <SectionHeading title={refusals.title} />
-          <WarningCard items={refusals.items} columns={refusals.columns} />
+          <CheckCard items={refusals.items} columns={2} icon="check-circle" ignoreItemIcon className="ui-check-card--titles" />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--tight">
         <CTABanner {...cta} />
       </section>
 

@@ -2,26 +2,13 @@ import data from '../data/visitVisa.js';
 import PageHero from '../components/layout/PageHero.jsx';
 import SectionHeading from '../components/ui/SectionHeading.jsx';
 import CheckCard from '../components/ui/CheckCard.jsx';
-import FeatureCard from '../components/ui/FeatureCard.jsx';
-import WarningCard from '../components/ui/WarningCard.jsx';
+import PlainChecklist from '../components/ui/PlainChecklist.jsx';
 import CTABanner from '../components/ui/CTABanner.jsx';
 import HelpSection from '../components/ui/HelpSection.jsx';
 import Accordion from '../components/ui/Accordion.jsx';
 
 export default function VisitVisa() {
-  const {
-    hero,
-    intro,
-    canDo,
-    cannotDo,
-    requirements,
-    duration,
-    documents,
-    refusals,
-    cta,
-    help,
-    faqs,
-  } = data;
+  const { hero, intro, canDo, cannotDo, requirements, duration, documents, refusals, cta, help, faqs } = data;
 
   return (
     <>
@@ -40,51 +27,46 @@ export default function VisitVisa() {
       <section className="section">
         <div className="container">
           <SectionHeading title={canDo.title} />
-          <CheckCard items={canDo.items} columns={canDo.columns} />
+          <CheckCard items={canDo.items} columns={2} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={cannotDo.title} />
-          <CheckCard
-            items={cannotDo.items}
-            columns={cannotDo.columns}
-            icon="x"
-            className="ui-cannot-grid"
-          />
+          <CheckCard items={cannotDo.items} columns={2} icon="x" ignoreItemIcon className="ui-check-card--iconrow ui-check-card--danger" />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <SectionHeading title={requirements.title} subtitle={requirements.subtitle} />
-          <CheckCard items={requirements.items} columns={requirements.columns} />
+          <PlainChecklist items={requirements.items} columns={2} bordered={false} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--slate">
         <div className="container">
           <SectionHeading title={duration.title} />
-          <FeatureCard items={duration.items} columns={duration.columns} />
+          <CheckCard items={duration.items} columns={2} className="ui-check-card--iconrow" />
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <SectionHeading title={documents.title} />
-          <CheckCard items={documents.items} columns={documents.columns} icon="document" />
+          <CheckCard items={documents.items} columns={2} icon="file-text" ignoreItemIcon className="ui-check-card--iconrow" />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--slate">
         <div className="container">
           <SectionHeading title={refusals.title} subtitle={refusals.subtitle} />
-          <WarningCard items={refusals.items} columns={refusals.columns} />
+          <CheckCard items={refusals.items} columns={2} icon="alert-circle" ignoreItemIcon className="ui-check-card--iconrow ui-check-card--danger" />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--tight">
         <CTABanner {...cta} />
       </section>
 

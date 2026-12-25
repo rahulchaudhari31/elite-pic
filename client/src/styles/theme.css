@@ -1,53 +1,45 @@
 /* ==========================================================================
-   ElitePic — Global theme
-   Fonts: Plus Jakarta Sans (Google Fonts)
-   Palette: navy / bright blue / orange accent / soft card blue-grey
+   ElitePic �?" Global theme
    ========================================================================== */
 
 :root {
-  /* Brand colours */
-  --navy: #0a3a7a;
-  --navy-dark: #06306b;
-  --navy-deep: #072f6a;
-  --navy-ink: #041f49;
-  --blue: #0b4fbf;
-  --blue-700: #0a45a8;
-  --blue-100: #e8f0ff;
-  --orange: #f7941d;
-  --orange-600: #e2830c;
-  --orange-soft: #fdf1e2;
+  --navy: #003a70;
+  --navy-dark: #082f63;
+  --navy-deep: #082f63;
+  --navy-ink: #002244;
+  --blue: #004a99;
+  --blue-700: #003366;
+  --blue-100: #eff6ff;
+  --orange: #c8102e;
+  --orange-600: #c8102e;
+  --orange-soft: #fbe9ec;
 
-  /* Neutrals */
   --white: #ffffff;
-  --card: #f5f8fc;
-  --border: #e3eaf3;
-  --border-strong: #cfdcea;
-  --body: #4a5568;
-  --body-soft: #6b7a90;
-  --heading: #0a3a7a;
-  --ink: #13233d;
+  --card: #ffffff;
+  --slate: #f8fafc;
+  --border: #e5e7eb;
+  --border-strong: #e5e7eb;
+  --body: #4a5565;
+  --body-soft: #4a5565;
+  --heading: #003a70;
+  --ink: #1f2937;
 
-  /* Type */
   --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
-  /* Radii */
   --radius-sm: 8px;
-  --radius: 12px;
-  --radius-lg: 18px;
+  --radius: 10px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 
-  /* Shadows */
-  --shadow-xs: 0 1px 2px rgba(10, 58, 122, 0.06);
-  --shadow-sm: 0 6px 18px rgba(10, 58, 122, 0.07);
-  --shadow: 0 14px 38px rgba(10, 58, 122, 0.1);
-  --shadow-lg: 0 28px 70px rgba(10, 58, 122, 0.18);
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-sm: 0 2px 8px rgba(16, 24, 40, 0.05);
+  --shadow: 0 4px 12px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0 8px 24px rgba(16, 24, 40, 0.08);
 
-  /* Layout */
   --container: 1200px;
-  --section-y: 80px;
-  --header-h: 76px;
+  --section-y: 72px;
+  --header-h: 70px;
 
-  /* Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 

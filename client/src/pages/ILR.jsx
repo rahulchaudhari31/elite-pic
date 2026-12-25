@@ -3,24 +3,12 @@ import PageHero from '../components/layout/PageHero.jsx';
 import SectionHeading from '../components/ui/SectionHeading.jsx';
 import InfoBox from '../components/ui/InfoBox.jsx';
 import CheckCard from '../components/ui/CheckCard.jsx';
-import FeatureCard from '../components/ui/FeatureCard.jsx';
 import CTABanner from '../components/ui/CTABanner.jsx';
 import HelpSection from '../components/ui/HelpSection.jsx';
 import Accordion from '../components/ui/Accordion.jsx';
 
 export default function ILR() {
-  const {
-    hero,
-    intro,
-    whatIs,
-    routes,
-    eligibility,
-    absence,
-    feeCta,
-    afterIlr,
-    help,
-    faqs,
-  } = data;
+  const { hero, intro, whatIs, routes, eligibility, absence, feeCta, afterIlr, help, faqs } = data;
 
   return (
     <>
@@ -36,16 +24,16 @@ export default function ILR() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container">
           <InfoBox {...whatIs} />
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={routes.title} />
-          <FeatureCard items={routes.items} columns={routes.columns} />
+          <CheckCard items={routes.items} columns={2} icon="briefcase" className="ui-check-card--iconrow" />
         </div>
       </section>
 
@@ -56,17 +44,17 @@ export default function ILR() {
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--tint">
         <div className="container">
-          <InfoBox {...absence} />
+          <InfoBox {...absence} variant="card" />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--tight">
         <CTABanner {...feeCta} />
       </section>
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container">
           <InfoBox {...afterIlr} />
         </div>

@@ -204,7 +204,7 @@ export default function Navbar() {
               </li>
             ))}
 
-            {SIMPLE_LINKS.slice(2).map((link) => (
+            {SIMPLE_LINKS.filter((link) => link.label === 'Blog' || link.label === 'FAQ').map((link) => (
               <li key={link.to}>
                 <NavLink to={link.to} className={linkClass}>
                   {link.label}
