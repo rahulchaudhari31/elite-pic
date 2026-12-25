@@ -38,7 +38,7 @@ export default function InnovatorFounder() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      <section className="section">
         <div className="container">
           <TintedPanel {...endorsement} />
         </div>
@@ -51,7 +51,7 @@ export default function InnovatorFounder() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      <section className="section">
         <div className="container">
           <TintedPanel {...path} />
         </div>

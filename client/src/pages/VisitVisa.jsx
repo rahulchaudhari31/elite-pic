@@ -72,7 +72,7 @@ export default function VisitVisa() {
 
       <HelpSection {...help} />
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container container--narrow">
           <SectionHeading title={faqs.title} />
           <Accordion items={faqs.items} />

@@ -34,7 +34,7 @@ export default function CertificateOfSponsorship() {
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--slate">
         <div className="container">
           <SectionHeading title={assign.title} />
           <FeatureCard items={assign.items} columns={assign.columns} icon="briefcase" />
@@ -48,7 +48,7 @@ export default function CertificateOfSponsorship() {
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section section--slate">
         <div className="container">
           <SectionHeading title={salary.title} />
           <SalaryCard items={salary.items} columns={salary.columns} />
@@ -62,7 +62,7 @@ export default function CertificateOfSponsorship() {
         </div>
       </section>
 
-      <section className="section section--card">
+      <section className="section">
         <div className="container">
           <SectionHeading title={mistakes.title} />
           <WarningCard items={mistakes.items} columns={mistakes.columns} />
@@ -75,7 +75,7 @@ export default function CertificateOfSponsorship() {
 
       <HelpSection {...help} />
 
-      <section className="section">
+      <section className="section section--slate">
         <div className="container container--narrow">
           <SectionHeading title={faqs.title} />
           <Accordion items={faqs.items} />

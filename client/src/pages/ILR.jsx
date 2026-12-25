@@ -24,7 +24,7 @@ export default function ILR() {
         </div>
       </section>
 
-      <section className="section section--slate">
+      <section className="section">
         <div className="container">
           <InfoBox {...whatIs} />
         </div>
@@ -44,7 +44,7 @@ export default function ILR() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      <section className="section">
         <div className="container">
           <InfoBox {...absence} variant="card" />
         </div>
@@ -54,7 +54,7 @@ export default function ILR() {
         <CTABanner {...feeCta} />
       </section>
 
-      <section className="section section--slate">
+      <section className="section">
         <div className="container">
           <InfoBox {...afterIlr} />
         </div>

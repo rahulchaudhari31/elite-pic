@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import Icon from '../ui/Icon.jsx';
-import globeLogo from '../../assets/globe-logo.svg';
 
 const NAV_GROUPS = [
   {
@@ -148,13 +147,7 @@ export default function Navbar() {
     >
       <div className="container site-header__inner">
         <Link to="/" className="site-brand" aria-label="Elite PIC home" onClick={closeMobile}>
-          <img src={globeLogo} alt="" className="site-brand__logo" width="48" height="48" />
-          <span className="site-brand__text">
-            <span className="site-brand__name">
-              <em>elite</em> PIC
-            </span>
-            <span className="site-brand__tag">Personnel &amp; Immigration</span>
-          </span>
+          <img src="/images/logo.png" alt="Elite PIC" className="site-brand__logo" />
         </Link>
 
         <nav className="site-nav" aria-label="Primary">
@@ -204,7 +197,7 @@ export default function Navbar() {
               </li>
             ))}
 
-            {SIMPLE_LINKS.filter((link) => link.label === 'Blog' || link.label === 'FAQ').map((link) => (
+            {SIMPLE_LINKS.slice(2).map((link) => (
               <li key={link.to}>
                 <NavLink to={link.to} className={linkClass}>
                   {link.label}

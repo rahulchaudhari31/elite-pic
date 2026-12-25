@@ -25,7 +25,7 @@ export default function BritishCitizenship() {
         </div>
       </section>
 
-      <section className="section section--slate">
+      <section className="section">
         <div className="container">
           <InfoBox {...whatIs} />
         </div>

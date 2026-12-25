@@ -9,18 +9,24 @@ export default function CTAStrip() {
       <div className="container support-strip__inner">
         <a className="support-strip__item" href="tel:+441217782400">
           <span className="support-strip__icon" aria-hidden="true">
-            <Icon name="phone" size={22} />
+            <Icon name="phone" size={34} />
           </span>
-          <span className="support-strip__label">Need Any Support For Tour And Visa?</span>
+          <span className="support-strip__label">
+            Need Any Support For
+            <br />
+            Tour And Visa?
+          </span>
         </a>
-
-        <span className="support-strip__divider" aria-hidden="true" />
 
         <Link className="support-strip__item" to="/contact">
           <span className="support-strip__icon" aria-hidden="true">
-            <Icon name="check" size={22} />
+            <Icon name="check-circle" size={34} />
           </span>
-          <span className="support-strip__label">Are You Ready To Start Your UK Journey?</span>
+          <span className="support-strip__label">
+            Are You Ready To Start
+            <br />
+            Your UK Journey?
+          </span>
         </Link>
       </div>
     </section>

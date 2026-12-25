@@ -24,7 +24,7 @@ export default function ComplianceConsultancy() {
         </div>
       </section>
 
-      <section className="section section--slate">
+      <section className="section">
         <div className="container">
           <InfoBox {...services} bullet="dot" />
         </div>

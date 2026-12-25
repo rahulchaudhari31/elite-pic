@@ -3,7 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar.jsx';
 import CTAStrip from './CTAStrip.jsx';
 import Footer from './Footer.jsx';
-import FloatingActions from './FloatingActions.jsx';
+import ScrollToTop from './ScrollToTop.jsx';
 import SEO from '../seo/SEO.jsx';
 import useReveal from '../../hooks/useReveal.js';
 
@@ -27,8 +27,8 @@ export default function Layout() {
         <Outlet />
       </main>
       <CTAStrip />
-      <FloatingActions />
       <Footer />
+      <ScrollToTop />
     </div>
   );
 }
