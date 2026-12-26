@@ -1,0 +1,3 @@
+import about from '../../../data/about.js';
+import SectionHeading from '../../../components/ui/SectionHeading.jsx';
+export default function AboutTeamSection(){ const { team } = about; return (<section className="section" id="team"><div className="container"><SectionHeading eyebrow={team.eyebrow} title={team.title} text={team.text} /><div className="card-grid">{team.members.map((m)=>(<div key={m.name} className="team-card"><span className="team-card__avatar">{m.initials}</span><h3 className="team-card__name">{m.name}</h3><span className="team-card__role">{m.role}</span><p className="team-card__bio">{m.bio}</p></div>))}</div></div></section>); }

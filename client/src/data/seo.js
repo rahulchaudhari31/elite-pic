@@ -1,4 +1,4 @@
-export const SITE = {
+﻿export const SITE = {
   name: 'ElitePic',
   legalName: 'Elite Personnel & Immigration Consultancy',
   url: 'https://www.elitepic.co.uk',
@@ -79,6 +79,18 @@ const PAGES = {
     description:
       'Speak to an IAA-regulated immigration adviser in Birmingham. Call 0121 778 2400, email us or book a free eligibility consultation online.',
   },
+  '/components': {
+    title: 'UI Components | ElitePic',
+    description: 'Browse every UI component used across the ElitePic website.',
+  },
+  '/components-demo': {
+    title: 'UI Component Library | ElitePic',
+    description: 'A reference page for reusable UI building blocks used across ElitePic.',
+  },
+  '/page-components': {
+    title: 'Page Components | ElitePic',
+    description: 'See which UI components are used on each page of the ElitePic website.',
+  },
 };
 
 const FALLBACK = {
@@ -90,7 +102,28 @@ const FALLBACK = {
 
 export function getSeo(pathname) {
   const clean = pathname.replace(/\/+$/, '') || '/';
-  return PAGES[clean] || FALLBACK;
+  if (PAGES[clean]) return PAGES[clean];
+  if (clean.startsWith('/blog/')) {
+    return {
+      title: 'Immigration Insight | ElitePic',
+      description: 'Practical UK immigration guidance and insight from the ElitePic advisory team.',
+    };
+  }
+  if (clean.startsWith('/components/')) {
+    const name = clean.split('/').pop().replace(/-/g, ' ');
+    return {
+      title: `${name.replace(/\b\w/g, (m) => m.toUpperCase())} Component | ElitePic`,
+      description: 'Preview and usage details for an ElitePic UI component.',
+    };
+  }
+  if (clean.startsWith('/page-components/')) {
+    const name = clean.split('/').pop().replace(/-/g, ' ');
+    return {
+      title: `${name.replace(/\b\w/g, (m) => m.toUpperCase())} Page Components | ElitePic`,
+      description: 'See the components used on this ElitePic page.',
+    };
+  }
+  return FALLBACK;
 }
 
 export default PAGES;

@@ -1,0 +1,11 @@
+export { default as HeroSection } from './HeroSection.jsx';
+export { default as IntroSection } from './IntroSection.jsx';
+export { default as WhatIsSection } from './WhatIsSection.jsx';
+export { default as AssignSection } from './AssignSection.jsx';
+export { default as RequirementsSection } from './RequirementsSection.jsx';
+export { default as SalarySection } from './SalarySection.jsx';
+export { default as TimeframesSection } from './TimeframesSection.jsx';
+export { default as MistakesSection } from './MistakesSection.jsx';
+export { default as CtaSection } from './CtaSection.jsx';
+export { default as HelpSectionBlock } from './HelpSectionBlock.jsx';
+export { default as FaqsSection } from './FaqsSection.jsx';

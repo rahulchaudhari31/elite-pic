@@ -1,0 +1,10 @@
+export { default as HeroSection } from './HeroSection.jsx';
+export { default as IntroSection } from './IntroSection.jsx';
+export { default as WhyTrainingSection } from './WhyTrainingSection.jsx';
+export { default as AttendSection } from './AttendSection.jsx';
+export { default as CoursesSection } from './CoursesSection.jsx';
+export { default as FormatsSection } from './FormatsSection.jsx';
+export { default as OutcomesSection } from './OutcomesSection.jsx';
+export { default as CtaSection } from './CtaSection.jsx';
+export { default as HelpSectionBlock } from './HelpSectionBlock.jsx';
+export { default as FaqsSection } from './FaqsSection.jsx';

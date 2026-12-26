@@ -1,0 +1,9 @@
+export { default as HeroSection } from './HeroSection.jsx';
+export { default as IntroSection } from './IntroSection.jsx';
+export { default as WhatIsSection } from './WhatIsSection.jsx';
+export { default as EligibilitySection } from './EligibilitySection.jsx';
+export { default as FeeCtaSection } from './FeeCtaSection.jsx';
+export { default as HowToApplySection } from './HowToApplySection.jsx';
+export { default as DocumentsSection } from './DocumentsSection.jsx';
+export { default as HelpSectionBlock } from './HelpSectionBlock.jsx';
+export { default as FaqsSection } from './FaqsSection.jsx';

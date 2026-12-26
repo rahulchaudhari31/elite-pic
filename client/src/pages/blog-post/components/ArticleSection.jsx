@@ -1,0 +1,4 @@
+import Icon from '../../../components/ui/Icon.jsx';
+export default function BlogPostArticleSection({ post, paragraphs }) {
+  return (<section className="section section--tight"><div className="container container--narrow"><div className="article-meta"><span className="article-meta__item"><Icon name="calendar" size={16} />{post.date}</span><span className="article-meta__item"><Icon name="clock" size={16} />{post.readTime}</span><span className="article-meta__item"><Icon name="users" size={16} />{post.author}</span><span className="pill pill--blue">{post.category}</span></div><div className="article-hero-media"><img src={post.image} alt={post.title} /></div><article className="article-body">{paragraphs.length > 0 ? paragraphs.map((paragraph)=>(<p key={paragraph.slice(0,40)}>{paragraph}</p>)) : <p>{post.excerpt}</p>}</article></div></section>);
+}
